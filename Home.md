@@ -3,3 +3,5 @@
 ### [Features List](https://github.com/MrBird88/capstone-yelp-clone/wiki/Features-List)
 
 ### [Database Schema](https://github.com/MrBird88/capstone-yelp-clone/wiki/Database-Schema)
+
+### [User Stories](https://github.com/MrBird88/capstone-yelp-clone/wiki/User-Stories)
