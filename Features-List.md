@@ -1,4 +1,4 @@
-# MVP Feature List [^*]
+# MVP Feature List
 
 ## 1. Users
 
@@ -35,4 +35,5 @@
 
 - Reserved for future use.
 
-[^*]: Feature List is a living document and new features will be added/updated as the project progresses.
+
+Note: Feature List is a living document and new features will be added/updated as the project progresses.
