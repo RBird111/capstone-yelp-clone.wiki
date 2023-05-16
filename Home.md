@@ -5,3 +5,5 @@
 ### [Database Schema](https://github.com/MrBird88/capstone-yelp-clone/wiki/Database-Schema)
 
 ### [User Stories](https://github.com/MrBird88/capstone-yelp-clone/wiki/User-Stories)
+
+## [Wireframe](https://github.com/MrBird88/capstone-yelp-clone/wiki/Wireframe)
