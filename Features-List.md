@@ -31,9 +31,10 @@
 - Logged in users can:
   - Add/update/delete images on their profile and/or reviews (if they own the images).
 
-## 5. Future
+## 5. Google API
 
-- Reserved for future use.
+- Integrate Google Maps API
+- Allow logged in users to see businesses near their geographic locations.
 
 
 Note: Feature List is a living document and new features will be added/updated as the project progresses.
