@@ -86,14 +86,24 @@
 
 - As a logged in user or business owner I can:
 
-  - create a page for a business.
+  - create a page for a business by submitting information into a form.
 
 ### Update
 - As a logged in business owner I can:
 
   - claim a business page as my own.
 
+    - I would like to see a modal with a claim button
+
+    - once claimed I don't want other users to be able to claim my business.
+
   - update information on the page.
+
+    - I would like to be able to remove images from my page.
+
+    - I would like to add my own images to the page.
+
+    - I would like to add images submitted by users in their reviews.
 
 
 Note: This is a living document and new user stories will be added as the project progresses.
