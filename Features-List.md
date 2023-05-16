@@ -8,7 +8,7 @@
 - Logged in users are directed back to the landing page where they can view nearby businesses.
 - Logged out users can view businesses and reviews but cannot create reviews or business pages.
 
-## 3. Reviews
+## 2. Reviews
 
 - Users can view a business's reviews.
 - Logged in users can:
