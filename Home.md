@@ -6,4 +6,4 @@
 
 ### [User Stories](https://github.com/MrBird88/capstone-yelp-clone/wiki/User-Stories)
 
-## [Wireframe](https://github.com/MrBird88/capstone-yelp-clone/wiki/Wireframe)
+### [Wireframe](https://github.com/MrBird88/capstone-yelp-clone/wiki/Wireframe)
