@@ -34,13 +34,17 @@
 ## 5. Google API
 
 - Integrate Google Maps API
-- Allow logged in users to see businesses near their geographic locations.
+- Logged in users can:
+  - See businesses near them.
+  - Search for businesses near them.
 
 ## 6. AWS
 
 - Integrate AWS
-- Allow logged in users to add/remove images to their reviews
-- Allow business owners to add/remove images to their businesses
+- Logged in users can:
+  - add/remove images on their reviews
+- Business owners can:
+  - add/remove images on their business page.
 
 
 Note: Feature List is a living document and new features will be added/updated as the project progresses.
