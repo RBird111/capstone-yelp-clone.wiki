@@ -78,4 +78,22 @@
 
   - I would like to be able to do this on a page that includes all my reviews `/user/reviews`.
 
+## Business
+
+---
+
+### Create
+
+- As a logged in user or business owner I can:
+
+  - create a page for a business.
+
+### Update
+- As a logged in business owner I can:
+
+  - claim a business page as my own.
+
+  - update information on the page.
+
+
 Note: This is a living document and new user stories will be added as the project progresses.
