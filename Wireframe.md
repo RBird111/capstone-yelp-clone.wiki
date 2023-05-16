@@ -23,6 +23,8 @@
 
 ![business reviews](https://github.com/MrBird88/capstone-yelp-clone/blob/main/assets/Wireframe/business-reviews.png)
 
+![business create/update](https://github.com/MrBird88/capstone-yelp-clone/blob/main/assets/Wireframe/business-create-update.png)
+
 ## Profile Dropdown
 
 ![dropdown](https://github.com/MrBird88/capstone-yelp-clone/blob/main/assets/Wireframe/profile-dropdown.png)
